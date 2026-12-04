@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>印记 MarkSeal - 技术支持与常见问题</title>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", sans-serif; max-width: 760px; margin: 40px auto; padding: 0 20px; line-height: 1.7; color: #1f2937; }
+    h1 { font-size: 26px; margin-bottom: 8px; }
+    h2 { font-size: 18px; margin-top: 26px; color: #111827; }
+    .meta { color: #6b7280; font-size: 14px; margin-bottom: 24px; }
+    .faq { background: #f9fafb; border: 1px solid #e5e7eb; border-radius: 10px; padding: 14px 18px; margin: 12px 0; }
+  </style>
+</head>
+<body>
+  <h1>印记 MarkSeal 技术支持</h1>
+  <div class="meta">个人图片防盗水印与隐形数字签名工具（iOS / iPadOS / macOS）</div>
+
+  <div class="faq">
+    <strong>Q1：别人用 AI 擦除了图片上的明水印，还能验证归属吗？</strong>
+    <p>可以。本应用先将您的 Ed25519 数字签名与图片感知指纹写入画面底层的频域盲水印中，再覆盖可见水印。只要图片没有经过极端裁剪或超低分辨率缩放，均可在「取证验真」中提取并验证归属。</p>
+  </div>
+
+  <div class="faq">
+    <strong>Q2：更换手机后，如何验证以前签发过的图片？</strong>
+    <p>请在旧设备的「密钥中心」点击「导出完整密钥备份 (.json)」妥善保存；在新设备上选择「从备份文件恢复密钥」即可无缝恢复历史签名身份。</p>
+  </div>
+
+  <div class="faq">
+    <strong>Q3：如何向第三方证明某张图片是我发出的？</strong>
+    <p>请勿将私钥或 .json 备份发给他人。只需在「密钥中心」复制您的<strong>公钥</strong>发送给对方，对方通过「添加公钥用于验真」即可独立核验图片签名真伪与您预设的备注。</p>
+  </div>
+
+  <h2>联系方式</h2>
+  <p>如遇到问题或功能建议，请发送邮件至：<a href="mailto:fhlj.zc@gmail.com"><strong>fhlj.zc@gmail.com</strong></a>，或在 <a href="https://github.com/TonyZhang-code/markseal-site/issues">GitHub Issues</a> 提交反馈，开发者会尽快回复。</p>
+</body>
+</html>
